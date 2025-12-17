@@ -1,0 +1,4 @@
+apiVersion: v2
+name: <application-name-frontend>
+description: A Helm chart for deploying the application, a frontend service for managing submissions in a Kubernetes environment.
+version: 1.0.0

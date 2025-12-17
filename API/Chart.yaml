@@ -1,0 +1,4 @@
+apiVersion: <version>
+name: app-name
+description: A brief description of the application and service
+version: <x.x.x>

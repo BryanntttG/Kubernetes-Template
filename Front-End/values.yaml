@@ -1,0 +1,18 @@
+microservice: ## general service details
+  name: <application-name-frontend>
+  namespace: <application-group-namespace>
+  replicas: 1
+
+workload:  ## container specific configurations
+  image: <image-name-frontend>:<tag>
+  port: <Port-Number>
+  resources:
+    memory: "128Mi"
+    cpu: "200m"
+  livenessDelay: 15
+
+env:   ## environment variables
+  GRADE_SERVICE_HOST: <api-group-name>
+
+
+## upgrade to include host for ingress

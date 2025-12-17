@@ -1,0 +1,20 @@
+microservice:
+  name: <application-name>-api
+  namespace: <application-namespace>
+  replicas: 2
+workload:   ## container specific configurations
+  image: <image-name>:<tag>
+  port: <Port-Number>
+  resources:
+    memory: "128Mi"
+    cpu: "128m"
+  livenessDelay: 15
+
+env:     ## environment variables
+  MONGODB_HOST: mongodb
+  MONGODB_PORT: "27017"
+
+secrets:  ## sensitive data
+  MONGODB_USER: 'user'
+  MONGODB_PASSWORD: 'password'
+  MONGODB_URI: 'mongodb://user:password123@mongodb-grade-submission-svc.mongodb.svc.cluster.local:27017/grades'
